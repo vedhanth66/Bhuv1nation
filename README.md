@@ -1,82 +1,41 @@
-# Bhuv1nation Website
+# Bhuv1Nation
 
-A complete, animated, pastel-themed website for Bhuv1nation home page, content showcase,
-brand collaboration form, and an interactive appointment booking system.
+Independent documentary and storytelling site. Plain HTML/CSS/JS, no build step.
 
-## Files
+## Structure
 
-```
-bhuv1nation-website/
-├── index.html   → all page content/structure
-├── style.css    → all styling, animations, layout, colors
-├── script.js    → all interactivity (nav, calendar, forms, dashboard)
-└── README.md    → this file
-```
+| File | Purpose |
+|---|---|
+| `index.html` | Home: hero, 4 categories, featured story, latest |
+| `stories.html` | All stories, filtered with `?c=inspires\|decoded\|behind-the-scenes\|explores` |
+| `watch.html?v=<slug>` | Individual video page (built from `data/videos.json`) |
+| `about.html`, `contact.html` | About/founder; collaboration form and story-submission form |
+| `site.js` | Shared header/footer, EN/ಕನ್ನಡ strings, search (press `/`), rendering |
+| `data/videos.json` | **All video content.** The admin panel edits this file |
+| `admin/` | Decap CMS admin panel (`/admin/`) |
 
-No build step, no dependencies to install it's plain HTML/CSS/JS.
+Run locally: `npx serve .` (or any static server) and open the printed URL.
 
-## How to run it locally
+## Adding a video
 
-**Easiest option:** just double-click `index.html` and it opens in your browser. Everything
-works this way layout, animations, forms.
+Add an entry to `data/videos.json` (or use the admin panel). The thumbnail comes from
+YouTube automatically unless you upload a custom one. Kannada fields (`title_kn`,
+`description_kn`, `story_kn`) are optional; English is shown if they are empty.
 
-**Recommended option (local server):** some browsers are stricter about local files, so a
-quick local server avoids any edge cases. Pick whichever you have installed:
+## Admin panel setup (one-time, not done yet)
 
-Using Python (already on most Macs/Linux, and on Windows if installed):
-```bash
-cd bhuv1nation-website
-python3 -m http.server 8000
-```
-Then open http://localhost:8000 in your browser.
+The admin saves changes as commits to GitHub, which Vercel then redeploys.
 
-Using Node.js:
-```bash
-cd bhuv1nation-website
-npx serve .
-```
-It will print a local URL to open.
+1. Put this project in a GitHub repo and edit `admin/config.yml`: set `repo: owner/name`.
+2. Decap needs a GitHub OAuth proxy to log in. Create a GitHub OAuth App, deploy an OAuth
+   proxy (e.g. a small Vercel/Cloudflare function), and set `base_url` in `admin/config.yml`.
+3. Visit `/admin/` and log in with GitHub.
 
-Using VS Code: install the "Live Server" extension, right-click `index.html` → "Open with Live Server".
+## Forms
 
-To stop a running server, press `Ctrl + C` in the terminal.
+Both forms post to Formspree (`xbdnjvaw`, set in `site.js`); submissions arrive by email.
 
-## Before this goes live update these
+## Seed content
 
-1. **Your photo** open `index.html`, search for `📸 REPLACE PHOTO` (two spots: the hero
-   section and the About section). Replace the placeholder `<div class="portrait-placeholder">`
-   with `<img src="your-photo.jpg" class="portrait-photo" alt="Bhuvan Bhuv1nation">` and
-   place your photo file in this folder.
-2. **Contact email** currently `bhuv1nation@gmail.com` (search and replace in `index.html`).
-3. **Instagram / X links** currently placeholder `href="#"` in the footer and Contact section.
-4. **Admin passcode** in `script.js`, search for `ADMIN_PASSCODE = 'bhuv2026'` and change it
-   to something private. This unlocks the "Creator Login" dashboard in the footer, which lists
-   booking and collaboration form submissions.
-
-## Important: how the booking/collab forms save data
-
-The forms are wired to a persistent storage API that only exists **inside Claude.ai**, when this
-site is opened as a Claude-rendered artifact. That's what powers the "Creator Login" dashboard.
-
-If you host these files on your own domain (Netlify, Vercel, GitHub Pages, your own server,
-etc.), that storage API won't be present. The site is built to handle this gracefully: if it
-can't save a submission, it automatically opens the visitor's email app with the details
-pre-filled instead, so you never silently lose an inquiry. But for a real production setup where
-submissions save to a real database and notify you automatically, you'll want to connect a form
-backend options include:
-
-- **Formspree** or **Web3Forms** paste an endpoint URL into the two `<form>` tags, minimal setup
-- **A small custom backend** (Node/Express + a database) if you want full control
-- **Calendly embed** as an alternative to the custom calendar, if you'd rather offload scheduling entirely
-
-Happy to help wire up any of these when you're ready to go live.
-
-## Deploying
-
-Since it's fully static, you can deploy by dragging this folder into:
-- Netlify (drag-and-drop at app.netlify.com/drop)
-- Vercel
-- GitHub Pages
-- Any standard web host
-
-No configuration needed beyond the updates listed above.
+The three videos in `data/videos.json` are real uploads used as placeholders. Their
+categories, titles and stories are placeholders; replace them with your documentaries.

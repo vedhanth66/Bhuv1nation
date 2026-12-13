@@ -1,0 +1,60 @@
+# Admin panel (Decap CMS). Opens at /admin/ once GitHub login is set up (see README).
+backend:
+  name: github
+  repo: OWNER/REPO        # TODO: replace with your GitHub "owner/repository"
+  branch: main
+  base_url: https://YOUR-OAUTH-PROXY.example.com   # TODO: see README "Admin panel setup"
+
+media_folder: images/uploads
+public_folder: /images/uploads
+locale: en
+
+collections:
+  - name: videos
+    label: Videos & Stories
+    files:
+      - name: videos
+        label: All videos
+        file: data/videos.json
+        fields:
+          - label: Videos
+            name: videos
+            widget: list
+            label_singular: video
+            summary: "{{fields.title}}"
+            fields:
+              - { label: "URL slug (lowercase, hyphens, unique)", name: slug, widget: string, hint: "e.g. the-people-who-keep-our-city-running" }
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - { label: Inspires, value: inspires }
+                  - { label: Decoded, value: decoded }
+                  - { label: Behind The Scenes, value: behind-the-scenes }
+                  - { label: Explores, value: explores }
+              - { label: Title (English), name: title, widget: string }
+              - { label: Title (Kannada), name: title_kn, widget: string, required: false }
+              - { label: Short description (English), name: description, widget: text }
+              - { label: Short description (Kannada), name: description_kn, widget: text, required: false }
+              - { label: YouTube video ID, name: youtube_id, widget: string, hint: "The part after v= in the YouTube link" }
+              - { label: Custom thumbnail, name: thumbnail, widget: image, required: false, hint: "Leave empty to use the YouTube thumbnail" }
+              - { label: Duration, name: duration, widget: string, required: false, hint: "e.g. 15 min" }
+              - { label: Publish date, name: date, widget: string, hint: "YYYY-MM-DD" }
+              - { label: Featured on homepage, name: featured, widget: boolean, default: false }
+              - { label: Story (English), name: story, widget: text, required: false, hint: "Separate paragraphs with a blank line" }
+              - { label: Story (Kannada), name: story_kn, widget: text, required: false }
+              - { label: Key facts, name: facts, widget: list, required: false, field: { label: Fact, name: fact, widget: string } }
+              - label: References
+                name: references
+                widget: list
+                required: false
+                fields:
+                  - { label: Label, name: label, widget: string }
+                  - { label: URL, name: url, widget: string }
+              - label: Photographs
+                name: photos
+                widget: list
+                required: false
+                fields:
+                  - { label: Image, name: image, widget: image }
+                  - { label: Caption, name: caption, widget: string, required: false }

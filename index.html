@@ -3,328 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bhuv1nation</title>
-<meta name="description" content="Official site of Bhuv1nation vlogs and lifestyle content from Bengaluru. Start a brand collaboration.">
-<meta property="og:title" content="Bhuv1nation Bhuvan | Bengaluru Vlogger">
-<meta property="og:description" content="Vlogs and lifestyle content from Bengaluru. Start a brand collaboration.">
+<title>Bhuv1Nation — Look Beyond. Question Everything. Understand the Truth.</title>
+<meta name="description" content="An independent storytelling and documentary platform from Karnataka. Untold stories, inspiring people, social realities and unexplored places.">
+<meta property="og:title" content="Bhuv1Nation — Look Beyond. Question Everything. Understand the Truth.">
+<meta property="og:description" content="An independent storytelling and documentary platform from Karnataka. Untold stories, inspiring people, social realities and unexplored places.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%237C63C0'/%3E%3Ctext x='50' y='68' font-size='58' font-family='Georgia,serif' font-style='italic' fill='%23FDF8F4' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="icon" href="assets/avatar.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<script>
-  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<link rel="stylesheet" href="style.css">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 </head>
-<body>
+<body data-page="home">
+<div id="hdr-slot"></div>
+<main>
 
-<div id="preloader">
-  <div class="preloader-bg"></div>
-  <div class="preloader-overlay"></div>
-  <div class="preloader-content">
-    <h1 class="preloader-logo" id="preloaderLogo">
-      <span style="--i:1">B</span><span style="--i:2">H</span><span style="--i:3">U</span><span style="--i:4">V</span><span class="one" style="--i:5">1</span><span style="--i:6">N</span><span style="--i:7">A</span><span style="--i:8">T</span><span style="--i:9">I</span><span style="--i:10">O</span><span style="--i:11">N</span>
-    </h1>
-    <div class="preloader-subtitle">A DAY WITHOUT LAUGHTER IS A DAY WASTED</div>
-    <div class="preloader-progress-wrap">
-      <div class="preloader-progress-bar">
-        <div class="preloader-progress-fill" id="preloaderProgressFill"></div>
-      </div>
-      <div class="preloader-percentage" id="preloaderPercentage">00</div>
-    </div>
-  </div>
-</div>
-
-<!-- ============================= NAV ============================= -->
-<header id="siteHeader">
-  <div class="container nav-inner">
-    <a href="#home" class="logo">Bhuv<span class="one">1</span>nation</a>
-    <nav class="nav-links" id="navLinks">
-      <a href="#home" data-nav="home">Home</a>
-      <a href="#about" data-nav="about">About</a>
-      <a href="#content" data-nav="content">Content</a>
-      <a href="#collab" data-nav="collab">Collab</a>
-      <a href="#contact" data-nav="contact">Contact</a>
-    </nav>
-    <div class="nav-actions">
-      <a class="yt-pill" href="https://youtube.com/@bhuv1nation?si=a0fhy65wFQA2UdaK" target="_blank" rel="noopener">
-        <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.4 3.5 12 3.5 12 3.5s-7.4 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2 .6 9.4.6 9.4.6s7.4 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5l6.3 3.5-6.3 3.5Z"/></svg>
-        <span>YouTube</span>
-      </a>
-      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
-        <svg class="icon" id="burgerIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
-
-<!-- ============================= HERO ============================= -->
 <section class="hero" id="home">
-  <div class="hero-bg" id="heroBg"></div>
-  <div class="hero-blobs" id="heroBlobs">
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="hTag"></div>
+    <h1><span data-i18n="h1a"></span><span data-i18n="h1b"></span><span data-i18n="h1c"></span></h1>
+    <p class="sub" data-i18n="hSub"></p>
+    <a class="btn" href="#featured"><span data-i18n="explore"></span> →</a>
   </div>
-  <div class="container hero-inner">
-    <div class="hero-text">
-      <div class="kannada-greet">ನಮಸ್ಕಾರ GUYSSSS...</div>
-      <div class="eyebrow hero-meta-tag">Bengaluru · Lifestyle Vlogs</div>
-      <h1>Welcome to<br>my <em>world.</em></h1>
-      <p class="hero-lede">Vlogs and slice-of-life stories from Bengaluru filmed one frame at a time. Hit subscribe and let's scale new heights together.</p>
-      <div class="hero-cta-row">
-        <a href="#collab" class="btn btn-primary">Start a Collab</a>
-      </div>
-      <div class="hero-chips">
-        <span class="pill-static">🎥 Kannada &amp; Telugu content</span>
-        <span class="pill-static">📍 Based in Bengaluru</span>
-        <span class="pill-static">🔔 New vlogs</span>
-      </div>
-    </div>
-    <div class="hero-portrait-wrap" id="avatar3d-wrap">
-      <!-- Hidden 3D Canvas (Not deleted, just hidden) -->
-      <canvas id="avatarCanvas" style="display: none;"></canvas>
-      <!-- Particle Fountain Canvas -->
-      <canvas id="fountainCanvas"></canvas>
-    </div>
-  </div>
-  <a href="#peek" class="scroll-cue">
-    Scroll
-    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
-  </a>
+  <div class="scroll-cue"><i></i><span data-i18n="scroll"></span></div>
 </section>
 
-<!-- ============================= FILMSTRIP ============================= -->
-<section class="filmstrip-section" id="peek">
-  <div class="container filmstrip-head">
-    <h3>A peek into my world</h3>
-    <a href="https://youtube.com/@bhuv1nation?si=a0fhy65wFQA2UdaK" target="_blank" rel="noopener">Visit Channel &rarr;</a>
-  </div>
-  <div class="filmstrip-track" id="filmstripTrack">
-    <!-- cards injected by JS (duplicated for seamless loop) -->
+<section class="s" style="padding-top:60px">
+  <div class="wrap">
+    <div class="s-head"><div><div class="eyebrow" data-i18n="catsT"></div></div></div>
+    <div class="cats" id="cats"></div>
   </div>
 </section>
 
-<!-- ============================= TICKER ============================= -->
-<div class="ticker">
-  <div class="ticker-track" id="tickerTrack"></div>
-</div>
-
-<!-- ============================= ABOUT ============================= -->
-<section class="section-py" id="about">
-  <div class="container about-grid">
-    <div class="about-portrait reveal">
-      <img src="avatar.jpg" alt="Bhuv1nation avatar" class="about-portrait-img">
-    </div>
-    <div class="about-copy">
-      <div class="eyebrow reveal">About</div>
-      <h2 class="section-title reveal">The face behind the <em>camera</em></h2>
-      <p class="reveal">I'm Bhuvan known online as Bhuv1nation. What started as a way to share small everyday moments has grown into a running diary of life and Bengaluru culture, filmed one frame at a time.</p>
-      <p class="reveal">Every video is a thank-you to the people who show up for it that's really the whole idea behind this channel. If you're a brand, a fellow creator, or just someone who wants to say hi in person, I'd love to hear from you.</p>
-      <div class="chip-row about-chip-row reveal">
-        <span class="pill-static">Vlogs</span>
-        <span class="pill-static">Kannada + Telugu</span>
-        <span class="pill-static">Lifestyle &amp; Travel</span>
-        <span class="pill-static">Bengaluru, India</span>
-      </div>
-    </div>
+<section class="s" id="featured" style="padding-top:20px">
+  <div class="wrap">
+    <div class="s-head"><div><div class="eyebrow" data-i18n="featured"></div></div></div>
+    <div class="feature" id="feature"></div>
   </div>
 </section>
 
-<!-- ============================= CONTENT PILLARS ============================= -->
-<section class="section-py pillars-section" id="content">
-  <div class="section-blobs">
-    <div class="sec-blob sec-blob-1"></div>
-    <div class="sec-blob sec-blob-2"></div>
-  </div>
-  <div class="container">
-    <div class="eyebrow reveal">Content</div>
-    <h2 class="section-title reveal">What you'll find <em>on the channel</em></h2>
-    <p class="section-lede reveal">Four recurring threads that run through everything I post.</p>
-    <div class="pillars-grid">
-      <div class="pillar-card reveal">
-        <span class="pillar-number">01</span>
-        <h4>Vlogs</h4>
-        <p>Real days, unfiltered mornings, errands, chaos and calm, all in one frame.</p>
-      </div>
-      <div class="pillar-card reveal">
-        <span class="pillar-number">02</span>
-        <h4>Travel &amp; Adventure</h4>
-        <p>Weekend getaways, road trips, and exploring scenic spots around Karnataka.</p>
-      </div>
-      <div class="pillar-card reveal">
-        <span class="pillar-number">03</span>
-        <h4>Bengaluru Diaries</h4>
-        <p>Cafés, traffic, weather, weekend escapes the city as I actually live it.</p>
-      </div>
-      <div class="pillar-card reveal">
-        <span class="pillar-number">04</span>
-        <h4>Life Updates</h4>
-        <p>The bigger moments decisions, milestones and lessons, talked through honestly.</p>
-      </div>
-    </div>
+<section class="s" style="padding-top:20px">
+  <div class="wrap">
+    <div class="s-head"><div><div class="eyebrow" data-i18n="latest"></div></div><a class="more" href="stories.html"><span data-i18n="viewAll"></span> →</a></div>
+    <div class="grid" id="latest"></div>
   </div>
 </section>
 
-<!-- ============================= COLLAB ============================= -->
-<section class="section-py" id="collab">
-  <div class="container">
-    <div class="eyebrow reveal">Collaborate</div>
-    <h2 class="section-title reveal">Let's build something <em>together</em></h2>
-    <p class="section-lede reveal">I work with brands that fit naturally into my day-to-day content lifestyle, food, travel and more. Tell me about your brand and what you have in mind, and I'll get back to you personally.</p>
-
-    <div class="collab-grid">
-      <div class="reveal">
-        <h4 style="font-size:19px;margin-bottom:4px;">Why partner with me</h4>
-        <div class="collab-benefits">
-          <div class="benefit-item">
-            <div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-            <div><h5>Authentic storytelling</h5><p>Content that feels like a recommendation from a friend, not an ad break.</p></div>
-          </div>
-          <div class="benefit-item">
-            <div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <div><h5>Engaged South Indian audience</h5><p>A community that actually watches, comments and shows up in Kannada &amp; Telugu.</p></div>
-          </div>
-          <div class="benefit-item">
-            <div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/></svg></div>
-            <div><h5>Natural lifestyle × travel crossover</h5><p>Perfect for D2C brands, cafés, local businesses and travel partners alike.</p></div>
-          </div>
-          <div class="benefit-item">
-            <div class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-            <div><h5>Based in India's tech capital</h5><p>Easy in-person shoots, meetups and events around Bengaluru.</p></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="form-card reveal">
-        <h4 style="font-size:19px;margin-bottom:16px;">What kind of collab?</h4>
-        <div class="chip-row" id="collabChips">
-          <button type="button" class="chip" data-value="Sponsored Video">Sponsored Video</button>
-          <button type="button" class="chip" data-value="Integration / Placement">Integration</button>
-          <button type="button" class="chip" data-value="Brand Trip or Event">Brand Trip</button>
-          <button type="button" class="chip" data-value="Channel Shoutout">Shoutout</button>
-          <button type="button" class="chip" data-value="Long-term Partnership">Long-term</button>
-          <button type="button" class="chip" data-value="Something Else">Something Else</button>
-        </div>
-        <form id="collabForm" action="https://formspree.io/f/xbdnjvaw" method="POST">
-          <input type="hidden" id="collabType" name="collabType">
-          <div class="form-grid" style="margin-top:22px;">
-            <div class="field" id="f-collabName">
-              <label>Your Name <span class="req">*</span></label>
-              <input type="text" name="name" id="collabName" placeholder="Full name">
-              <span class="field-error">Please enter your name.</span>
-            </div>
-            <div class="field" id="f-collabBrand">
-              <label>Brand / Company <span class="req">*</span></label>
-              <input type="text" name="brand" id="collabBrand" placeholder="Company name">
-              <span class="field-error">Please enter your brand name.</span>
-            </div>
-            <div class="field" id="f-collabEmail">
-              <label>Email <span class="req">*</span></label>
-              <input type="email" name="email" id="collabEmail" placeholder="you@brand.com">
-              <span class="field-error">Please enter a valid email.</span>
-            </div>
-            <div class="field" id="f-collabPhone">
-              <label>Phone (optional)</label>
-              <input type="tel" name="phone" id="collabPhone" placeholder="+91 00000 00000">
-            </div>
-
-            <div class="field full" id="f-collabMsg">
-              <label>Tell me about your brand &amp; idea <span class="req">*</span></label>
-              <textarea name="message" id="collabMsg" placeholder="What are you working on, and what did you have in mind?"></textarea>
-              <span class="field-error">Please add a short message.</span>
-            </div>
-          </div>
-          <button type="submit" class="btn btn-primary btn-block">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></svg>
-            Send Collab Request
-          </button>
-          <p style="font-size:12px; color:var(--ink-soft); margin-top:12px; text-align:center;">This form is powered by Formspree and will send an email directly to you.</p>
-        </form>
-      </div>
+<section class="s" style="padding-top:0">
+  <div class="wrap">
+    <div class="band reveal">
+      <div><h2 data-i18n="bandT"></h2><p data-i18n="bandP"></p></div>
+      <a class="btn" href="contact.html#submit"><span data-i18n="submit"></span> →</a>
     </div>
   </div>
 </section>
-
-
-<!-- ============================= CONTACT ============================= -->
-<section class="section-py contact-section" id="contact">
-  <div class="container">
-    <div class="eyebrow reveal">Get in Touch</div>
-    <h2 class="section-title reveal">Based in <em>Bengaluru</em>, open to the world</h2>
-    <div class="contact-grid">
-      <div class="contact-info reveal">
-        <div class="contact-row">
-          <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></div>
-          <div><small>Email</small><a href="mailto:bhuv1nation@gmail.com">bhuv1nation@gmail.com</a></div>
-        </div>
-        <div class="contact-row">
-          <div class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
-          <div><small>Location</small><span>Bengaluru, India</span></div>
-        </div>
-        <div>
-          <small style="display:block;color:var(--ink-faint);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;">Find me online</small>
-          <div class="social-row">
-            <a class="social-btn" href="https://youtube.com/@bhuv1nation?si=a0fhy65wFQA2UdaK" target="_blank" rel="noopener" aria-label="YouTube">
-              <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.4 3.5 12 3.5 12 3.5s-7.4 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c2 .6 9.4.6 9.4.6s7.4 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.5V8.5l6.3 3.5-6.3 3.5Z"/></svg>
-            </a>
-            <a class="social-btn" href="https://www.instagram.com/bhuv1nation/" target="_blank" rel="noopener" aria-label="Instagram">
-              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================= FOOTER ============================= -->
-<footer>
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <a href="#home" class="logo">Bhuv<span class="one">1</span>nation</a>
-        <p>Vlogs and lifestyle stories from Bengaluru. Thanks for stopping by.</p>
-      </div>
-      <div class="footer-cols">
-        <div class="footer-col">
-          <h6>Explore</h6>
-          <a href="#about">About</a>
-          <a href="#content">Content</a>
-        </div>
-        <div class="footer-col">
-          <h6>Work With Me</h6>
-          <a href="#collab">Collaborate</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-col">
-          <h6>Elsewhere</h6>
-          <a href="https://youtube.com/@bhuv1nation?si=a0fhy65wFQA2UdaK" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.instagram.com/bhuv1nation/" target="_blank" rel="noopener">Instagram</a>
-        </div>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Bhuv1nation. All rights reserved.</span>
-    </div>
-  </div>
-</footer>
-
-<!-- ============================= TOAST ============================= -->
-<div class="toast" id="toast">
-  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
-  <span id="toastMsg">Sent!</span>
-</div>
-
-<!-- Admin Modal Removed for Zero-Maintenance Model -->
-
-<script src="script.js"></script>
-<!-- 3D Toy hidden per client request: <script src="avatar3d.js"></script> -->
-<script src="fountain.js"></script>
+</main>
+<div id="ftr-slot"></div>
+<script src="site.js"></script>
 </body>
 </html>
