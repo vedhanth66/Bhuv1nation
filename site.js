@@ -15,7 +15,7 @@
 
   var T = {
     en: {
-      home: 'Home', stories: 'Stories', about: 'About', contact: 'Contact', submit: 'Submit a Story',
+      home: 'Home', stories: 'Stories', promote: 'Promotions', about: 'About', contact: 'Contact', submit: 'Submit a Story',
       search: 'Search', searchPh: 'Search stories, places, people…', noRes: 'Nothing found.',
       hTag: 'Independent documentary media · Karnataka',
       h1a: 'Look beyond.', h1b: 'Question everything.', h1c: 'Understand the truth.',
@@ -41,11 +41,23 @@
       name: 'Name', email: 'Email', org: 'Organisation (optional)', msg: 'Message', send: 'Send message',
       sTitle: 'Story title', sWho: 'Who or where is it about?', sLoc: 'Location', sDesc: 'Tell us the story', sContact: 'Phone or other contact (optional)', sSend: 'Submit story',
       sending: 'Sending…', sent: 'Thank you. We have received it.', fail: 'Could not send. Please email us directly at ' + EMAIL,
+      promoH: 'Partner with Bhuv1Nation', promoSub: 'Put your brand inside stories people actually watch, trust and share.',
+      offerT: 'What we offer',
+      pr1t: 'Documentary sponsorship', pr1d: 'Support a full-length film. Your brand is credited up front, with no interference in the story.',
+      pr2t: 'Branded story', pr2d: 'A story made with your brand at its centre, told in our documentary style and shot to cinema standards.',
+      pr3t: 'YouTube and Instagram', pr3d: 'Integrations, shout-outs, reels and community posts across our channels.',
+      pr4t: 'Events and campaigns', pr4d: 'On-ground coverage of launches, festivals, social drives and local initiatives.',
+      howT: 'How it works', st1t: 'Brief', st1d: 'Tell us about your brand, your goal and your timeline.', st2t: 'Concept', st2d: 'We propose a story or format that fits both your goal and our audience.', st3t: 'Publish and report', st3d: 'We produce, publish and share the results with you.',
+      stdT: 'Our standards', stdP: 'We stay editorially independent. We only partner with brands that fit our stories, and every sponsored piece is clearly disclosed to viewers.',
+      promoFormH: 'Start a promotion enquiry', promoFormP: 'Tell us what you have in mind. We reply by email.',
+      fBrand: 'Brand or organisation', fType: 'What are you interested in?', fBudget: 'Budget range (optional)',
+      t1: 'Documentary sponsorship', t2: 'Branded story', t3: 'YouTube / Instagram promotion', t4: 'Event or campaign coverage', t5: 'Something else',
+      pSend: 'Send enquiry',
       rights: '© 2026 Bhuv1Nation. All rights reserved.', privacy: 'Privacy Policy', terms: 'Terms of Service',
       fAbout: 'An independent storytelling and documentary platform from Karnataka.', fExplore: 'Explore', fConnect: 'Connect'
     },
     kn: {
-      home: 'ಮುಖಪುಟ', stories: 'ಕಥೆಗಳು', about: 'ನಮ್ಮ ಬಗ್ಗೆ', contact: 'ಸಂಪರ್ಕ', submit: 'ಕಥೆ ಕಳುಹಿಸಿ',
+      home: 'ಮುಖಪುಟ', stories: 'ಕಥೆಗಳು', promote: 'ಪ್ರಚಾರ', about: 'ನಮ್ಮ ಬಗ್ಗೆ', contact: 'ಸಂಪರ್ಕ', submit: 'ಕಥೆ ಕಳುಹಿಸಿ',
       search: 'ಹುಡುಕಿ', searchPh: 'ಕಥೆಗಳು, ಸ್ಥಳಗಳು, ವ್ಯಕ್ತಿಗಳನ್ನು ಹುಡುಕಿ…', noRes: 'ಏನೂ ಸಿಗಲಿಲ್ಲ.',
       hTag: 'ಸ್ವತಂತ್ರ ಡಾಕ್ಯುಮೆಂಟರಿ ಮಾಧ್ಯಮ · ಕರ್ನಾಟಕ',
       h1a: 'ಆಚೆ ನೋಡಿ.', h1b: 'ಎಲ್ಲವನ್ನೂ ಪ್ರಶ್ನಿಸಿ.', h1c: 'ಸತ್ಯವನ್ನು ಅರಿಯಿರಿ.',
@@ -71,6 +83,18 @@
       name: 'ಹೆಸರು', email: 'ಇಮೇಲ್', org: 'ಸಂಸ್ಥೆ (ಐಚ್ಛಿಕ)', msg: 'ಸಂದೇಶ', send: 'ಸಂದೇಶ ಕಳುಹಿಸಿ',
       sTitle: 'ಕಥೆಯ ಶೀರ್ಷಿಕೆ', sWho: 'ಯಾರ ಬಗ್ಗೆ / ಎಲ್ಲಿಯದು?', sLoc: 'ಸ್ಥಳ', sDesc: 'ಕಥೆಯನ್ನು ತಿಳಿಸಿ', sContact: 'ಫೋನ್ ಅಥವಾ ಇತರ ಸಂಪರ್ಕ (ಐಚ್ಛಿಕ)', sSend: 'ಕಥೆ ಕಳುಹಿಸಿ',
       sending: 'ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ…', sent: 'ಧನ್ಯವಾದಗಳು. ನಮಗೆ ತಲುಪಿದೆ.', fail: 'ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ' + EMAIL + ' ಗೆ ಇಮೇಲ್ ಮಾಡಿ',
+      promoH: 'Bhuv1Nation ಜೊತೆ ಪಾಲುದಾರರಾಗಿ', promoSub: 'ಜನ ನಿಜವಾಗಿ ನೋಡುವ, ನಂಬುವ ಮತ್ತು ಹಂಚಿಕೊಳ್ಳುವ ಕಥೆಗಳಲ್ಲಿ ನಿಮ್ಮ ಬ್ರಾಂಡ್ ಇರಲಿ.',
+      offerT: 'ನಾವು ನೀಡುವುದು',
+      pr1t: 'ಡಾಕ್ಯುಮೆಂಟರಿ ಪ್ರಾಯೋಜಕತ್ವ', pr1d: 'ಪೂರ್ಣ ಉದ್ದದ ಚಿತ್ರಕ್ಕೆ ಬೆಂಬಲ ನೀಡಿ. ನಿಮ್ಮ ಬ್ರಾಂಡ್‌ಗೆ ಆರಂಭದಲ್ಲೇ ಮನ್ನಣೆ, ಕಥೆಯಲ್ಲಿ ಯಾವುದೇ ಹಸ್ತಕ್ಷೇಪವಿಲ್ಲ.',
+      pr2t: 'ಬ್ರಾಂಡೆಡ್ ಕಥೆ', pr2d: 'ನಿಮ್ಮ ಬ್ರಾಂಡ್ ಕೇಂದ್ರವಾಗಿರುವ ಕಥೆ, ನಮ್ಮ ಡಾಕ್ಯುಮೆಂಟರಿ ಶೈಲಿಯಲ್ಲಿ, ಸಿನಿಮಾ ಗುಣಮಟ್ಟದಲ್ಲಿ.',
+      pr3t: 'YouTube ಮತ್ತು Instagram', pr3d: 'ನಮ್ಮ ಚಾನೆಲ್‌ಗಳಲ್ಲಿ ಇಂಟಿಗ್ರೇಷನ್, ಶೌಟ್‌ಔಟ್, ರೀಲ್ಸ್ ಮತ್ತು ಕಮ್ಯೂನಿಟಿ ಪೋಸ್ಟ್‌ಗಳು.',
+      pr4t: 'ಕಾರ್ಯಕ್ರಮ ಮತ್ತು ಅಭಿಯಾನ', pr4d: 'ಬಿಡುಗಡೆ, ಉತ್ಸವ, ಸಾಮಾಜಿಕ ಅಭಿಯಾನ ಮತ್ತು ಸ್ಥಳೀಯ ಉಪಕ್ರಮಗಳ ನೇರ ಕವರೇಜ್.',
+      howT: 'ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ', st1t: 'ಬ್ರೀಫ್', st1d: 'ನಿಮ್ಮ ಬ್ರಾಂಡ್, ಗುರಿ ಮತ್ತು ಸಮಯದ ಬಗ್ಗೆ ತಿಳಿಸಿ.', st2t: 'ಕಲ್ಪನೆ', st2d: 'ನಿಮ್ಮ ಗುರಿ ಮತ್ತು ನಮ್ಮ ವೀಕ್ಷಕರಿಗೆ ಹೊಂದುವ ಕಥೆ ಅಥವಾ ಸ್ವರೂಪವನ್ನು ನಾವು ಸೂಚಿಸುತ್ತೇವೆ.', st3t: 'ಪ್ರಕಟಣೆ ಮತ್ತು ವರದಿ', st3d: 'ನಾವು ತಯಾರಿಸಿ, ಪ್ರಕಟಿಸಿ, ಫಲಿತಾಂಶಗಳನ್ನು ನಿಮ್ಮೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳುತ್ತೇವೆ.',
+      stdT: 'ನಮ್ಮ ಮಾನದಂಡಗಳು', stdP: 'ನಾವು ಸಂಪಾದಕೀಯವಾಗಿ ಸ್ವತಂತ್ರರು. ನಮ್ಮ ಕಥೆಗಳಿಗೆ ಹೊಂದುವ ಬ್ರಾಂಡ್‌ಗಳ ಜೊತೆ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತೇವೆ, ಮತ್ತು ಪ್ರತಿಯೊಂದು ಪ್ರಾಯೋಜಿತ ವಿಷಯವನ್ನು ವೀಕ್ಷಕರಿಗೆ ಸ್ಪಷ್ಟವಾಗಿ ತಿಳಿಸಲಾಗುತ್ತದೆ.',
+      promoFormH: 'ಪ್ರಚಾರ ವಿಚಾರಣೆ ಆರಂಭಿಸಿ', promoFormP: 'ನಿಮ್ಮ ಯೋಜನೆಯನ್ನು ತಿಳಿಸಿ. ನಾವು ಇಮೇಲ್ ಮೂಲಕ ಉತ್ತರಿಸುತ್ತೇವೆ.',
+      fBrand: 'ಬ್ರಾಂಡ್ ಅಥವಾ ಸಂಸ್ಥೆ', fType: 'ನಿಮಗೆ ಏನು ಬೇಕು?', fBudget: 'ಬಜೆಟ್ ವ್ಯಾಪ್ತಿ (ಐಚ್ಛಿಕ)',
+      t1: 'ಡಾಕ್ಯುಮೆಂಟರಿ ಪ್ರಾಯೋಜಕತ್ವ', t2: 'ಬ್ರಾಂಡೆಡ್ ಕಥೆ', t3: 'YouTube / Instagram ಪ್ರಚಾರ', t4: 'ಕಾರ್ಯಕ್ರಮ ಅಥವಾ ಅಭಿಯಾನ ಕವರೇಜ್', t5: 'ಬೇರೆ ಏನಾದರೂ',
+      pSend: 'ವಿಚಾರಣೆ ಕಳುಹಿಸಿ',
       rights: '© 2026 Bhuv1Nation. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.', privacy: 'ಗೌಪ್ಯತಾ ನೀತಿ', terms: 'ಸೇವಾ ನಿಯಮಗಳು',
       fAbout: 'ಕರ್ನಾಟಕದ ಸ್ವತಂತ್ರ ಕಥಾ ಮತ್ತು ಡಾಕ್ಯುಮೆಂಟರಿ ವೇದಿಕೆ.', fExplore: 'ಅನ್ವೇಷಿಸಿ', fConnect: 'ಸಂಪರ್ಕಿಸಿ'
     }
@@ -98,25 +122,27 @@
   var videos = [];
 
   function header() {
-    var link = function (href, key, id) { return '<a href="' + href + '"' + (page === id ? ' class="on"' : '') + '>' + t(key) + '</a>'; };
-    return '<header class="site" id="hdr"><div class="wrap nav">' +
+    var link = function (href, key, id) { return '<a href="' + href + '" class="nl' + (page === id ? ' on' : '') + '">' + t(key) + '</a>'; };
+    return '<header class="site" id="hdr"><div class="wrap wide nav">' +
       '<a class="logo" href="index.html" aria-label="Bhuv1Nation"><img src="assets/avatar.jpg" alt=""><span class="nm">BHUV<b>1</b>NATION</span></a>' +
-      '<nav class="links" id="links">' + link('index.html', 'home', 'home') + link('stories.html', 'stories', 'stories') +
-      ORDER.map(function (k) { return '<a href="stories.html?c=' + k + '"' + (qs.get('c') === k && page === 'stories' ? ' class="on"' : '') + '>' + esc(CATS[k][lang][0]) + '</a>'; }).join('') +
-      link('about.html', 'about', 'about') + link('contact.html', 'contact', 'contact') + '</nav>' +
+      '<nav class="links" id="links">' + link('index.html', 'home', 'home') +
+      '<div class="dd"><a href="stories.html" class="nl' + (page === 'stories' ? ' on' : '') + '">' + t('stories') + '<span class="caret"></span></a><div class="dd-menu">' +
+      ORDER.map(function (k) { return '<a href="stories.html?c=' + k + '" class="nl' + (qs.get('c') === k && page === 'stories' ? ' on' : '') + '">' + esc(CATS[k][lang][0]) + '</a>'; }).join('') + '</div></div>' +
+      link('promotions.html', 'promote', 'promotions') + link('about.html', 'about', 'about') + link('contact.html', 'contact', 'contact') +
+      '<div class="menu-foot"><a href="' + YT + '" target="_blank" rel="noopener">YouTube</a><a href="' + IG + '" target="_blank" rel="noopener">Instagram</a><a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div></nav>' +
       '<div class="tools"><button class="ib" id="sBtn" aria-label="' + t('search') + '">' + ICON.search + '</button>' +
       '<div class="lang" role="group" aria-label="Language"><button data-l="en" class="' + (lang === 'en' ? 'on' : '') + '">EN</button><button data-l="kn" class="' + (lang === 'kn' ? 'on' : '') + '">ಕನ್ನಡ</button></div>' +
       '<a class="ib" href="' + YT + '" target="_blank" rel="noopener" aria-label="YouTube">' + ICON.yt + '</a>' +
       '<a class="ib" href="' + IG + '" target="_blank" rel="noopener" aria-label="Instagram">' + ICON.ig + '</a>' +
-      '<button class="ib burger" id="burger" aria-label="Menu">' + ICON.menu + '</button></div></div></header>' +
+      '<button class="ib burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button></div></div></header>' +
       '<div class="search" id="search" role="dialog" aria-label="' + t('search') + '"><button class="close" id="sClose" aria-label="Close">×</button><div class="wrap"><input id="sInput" type="search" placeholder="' + esc(t('searchPh')) + '" autocomplete="off"><div class="res" id="sRes"></div></div></div>';
   }
 
   function footer() {
-    return '<section class="strip"><div class="wrap"><a href="' + YT + '" target="_blank" rel="noopener"><span class="yt-dot">' + ICON.play + '</span>' + t('subscribe') + '</a><span class="gold">' + t('grow') + ' ♥</span></div></section>' +
-      '<footer class="site"><div class="wrap"><div class="fgrid"><div><a class="logo" href="index.html"><img src="assets/avatar.jpg" alt=""><span class="nm">BHUV<b>1</b>NATION</span></a><p>' + t('fAbout') + '</p></div>' +
+    return '<section class="strip"><div class="wrap wide"><a href="' + YT + '" target="_blank" rel="noopener"><span class="yt-dot">' + ICON.play + '</span>' + t('subscribe') + '</a><span class="gold">' + t('grow') + ' ♥</span></div></section>' +
+      '<footer class="site"><div class="wrap wide"><div class="fgrid"><div><a class="logo" href="index.html"><img src="assets/avatar.jpg" alt=""><span class="nm">BHUV<b>1</b>NATION</span></a><p>' + t('fAbout') + '</p></div>' +
       '<div><h4>' + t('fExplore') + '</h4>' + ORDER.map(function (k) { return '<a href="stories.html?c=' + k + '">' + esc(CATS[k][lang][0]) + '</a>'; }).join('') + '</div>' +
-      '<div><h4>Bhuv1Nation</h4><a href="about.html">' + t('about') + '</a><a href="contact.html">' + t('contact') + '</a><a href="contact.html#submit">' + t('submit') + '</a></div>' +
+      '<div><h4>Bhuv1Nation</h4><a href="promotions.html">' + t('promote') + '</a><a href="about.html">' + t('about') + '</a><a href="contact.html">' + t('contact') + '</a><a href="contact.html#submit">' + t('submit') + '</a></div>' +
       '<div><h4>' + t('fConnect') + '</h4><a href="' + YT + '" target="_blank" rel="noopener">YouTube</a><a href="' + IG + '" target="_blank" rel="noopener">Instagram</a><a href="mailto:' + EMAIL + '">' + EMAIL + '</a></div></div>' +
       '<div class="fbot"><span>' + t('rights') + '</span><span>' + t('privacy') + ' · ' + t('terms') + '</span></div></div></footer>';
   }
@@ -198,13 +224,18 @@
   function wireChrome() {
     var h = document.getElementById('hdr');
     var onS = function () { h.classList.toggle('solid', window.scrollY > 40); }; onS(); window.addEventListener('scroll', onS, { passive: true });
-    document.getElementById('burger').addEventListener('click', function () { document.getElementById('links').classList.toggle('open'); });
+    var links = document.getElementById('links'), burger = document.getElementById('burger');
+    links.querySelectorAll('.nl').forEach(function (a, i) { a.style.setProperty('--i', i); });
+    var setMenu = function (on) { links.classList.toggle('open', on); document.body.classList.toggle('menu-open', on); burger.setAttribute('aria-expanded', on); };
+    burger.addEventListener('click', function () { setMenu(!links.classList.contains('open')); });
+    links.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    window.addEventListener('resize', function () { if (innerWidth > 1100) setMenu(false); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { try { localStorage.setItem('b1n-lang', b.getAttribute('data-l')); } catch (e) {} location.reload(); }); });
     var s = document.getElementById('search'), inp = document.getElementById('sInput'), res = document.getElementById('sRes');
     var open = function () { s.classList.add('open'); inp.focus(); }, close = function () { s.classList.remove('open'); };
     document.getElementById('sBtn').addEventListener('click', open);
     document.getElementById('sClose').addEventListener('click', close);
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); open(); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); setMenu(false); } if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); open(); } });
     inp.addEventListener('input', function () {
       var q = inp.value.trim().toLowerCase();
       if (!q) { res.innerHTML = ''; return; }
